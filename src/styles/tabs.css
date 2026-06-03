@@ -1,0 +1,29 @@
+/* Tabs Component Styling */
+
+.tabs-container {
+    width: 100%;
+}
+
+.tab-list {
+    display: flex;
+    list-style: none;
+}
+
+.tab-button {
+    appearance: none;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.tab-panel {
+    display: none !important;
+    visibility: hidden;
+}
+
+.tab-panel.active {
+    display: flex !important;
+    visibility: visible;
+}
